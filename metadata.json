@@ -1,0 +1,6 @@
+{
+  "name": "Astro Autos — Drive Your Dreams",
+  "description": "Premier automotive dealership to buy verified luxury and performance cars, sell or trade in your vehicle, and shop curated automotive upgrades and detailing products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
